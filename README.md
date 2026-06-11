@@ -1,6 +1,7 @@
 # NexShop — Base de Datos
 
 **Alumno:** Noelia Barba Bräuer
+
 **Proyecto:** Base de Datos para NexShop Group S.A. - CodeArts
 
 
